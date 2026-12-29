@@ -1,0 +1,6 @@
+{
+  "name": "agent-team",
+  "version": "1.0.0",
+  "description": "Orchestrator + planner + frontend + backend + independent Codex reviewer. Opus plans, Sonnet implements, Codex reviews. Zero config.",
+  "license": "MIT"
+}

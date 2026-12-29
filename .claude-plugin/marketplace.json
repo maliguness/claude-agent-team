@@ -1,0 +1,14 @@
+{
+  "name": "agent-team",
+  "owner": {
+    "name": "maliguness"
+  },
+  "plugins": [
+    {
+      "name": "agent-team",
+      "source": "./",
+      "description": "Michael (orchestrator) + Jim (planner) + Stanley (frontend) + Dwight (backend) + Oscar (Codex reviewer)."
+    }
+  ],
+  "description": "Ready-made multi-agent team for Claude Code: orchestrator, planner, frontend, backend and an independent Codex reviewer."
+}
